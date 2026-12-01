@@ -5,7 +5,7 @@
 #include "SimpleIni.h"
 
 namespace Settings {
-    static constexpr auto INI_PATH = "Data/SKSE/Plugins/MiMod.ini";
+    static constexpr auto INI_PATH = "Data/SKSE/Plugins/" MOD_NAME ".ini";
 
     void Load() {
         CSimpleIniA ini;

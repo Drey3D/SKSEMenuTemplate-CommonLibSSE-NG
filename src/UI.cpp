@@ -33,7 +33,7 @@ namespace UI {
             return;
         }
 
-        SKSEMenuFramework::SetSection("Mi Mod Template");
+        SKSEMenuFramework::SetSection(MOD_DISPLAY_NAME);
         SKSEMenuFramework::AddSectionItem("Configuracion", MainMenu::Render);
     }
 }

@@ -9,7 +9,7 @@ cmake_minimum_required(VERSION 3.21)
 # [BEGIN set_project_name]
 # Set your project name. This will be the name of your SKSE .dll file.
 project(SKSEMenuTemplate VERSION 0.0.1 LANGUAGES CXX)
-
+set(MOD_DISPLAY_NAME "SKSE Menu Framework Template")
 # [END set_project_name]
 
 # #
@@ -86,3 +86,9 @@ if(DEFINED OUTPUT_FOLDER)
         )
     endif()
 endif()
+
+
+target_compile_definitions(${PROJECT_NAME} PRIVATE
+    MOD_NAME="${PROJECT_NAME}"
+    MOD_DISPLAY_NAME="${MOD_DISPLAY_NAME}"
+)
